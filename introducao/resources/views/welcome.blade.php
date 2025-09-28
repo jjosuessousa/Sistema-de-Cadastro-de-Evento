@@ -12,11 +12,11 @@
 </div>
 <div id="events-container" class="col-md12">
     <h2>Proximos Eventos</h2>
-    <p>Veja os Eventos dos proximos dias</p>
+    <p class="subtitle">Veja os Eventos dos proximos dias</p>
     <div id="cards-container" class="row">
         @foreach($events as $event)
         <div class="card col-md-3">
-            <img src="/img/palestra.jpg" alt="{{$event->title}}">
+            <img src="/img/events/{{$event->image}}" alt="{{$event->title}}">
             <div class="card-body">
                 <p class="card-date"> 10/09/2020 </p>
                <h5 class="class-title">{{$event -> title}}</h5>
